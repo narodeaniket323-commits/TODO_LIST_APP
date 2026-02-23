@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App - Starter Template</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="todo-App">
+            <header class="todo-header">
+                <h1>My Todo List</h1>
+                <p class="sub-title">Stay organized and productive</p>
+            </header>
+            <div class="todo-input-container">
+                <input type="text" id="todoInput" class="todo-input" placeholder="Add a new task..." autocomplete="off">
+
+                <button id="inputTodoBtn" class="TodoBtn">Add</button>
+            </div>
+            <div class="filter-container">
+                <button class="filter-Btn active" data-filter="all">All</button>
+                <button class="filter-Btn" data-filter="Active">Active</button>
+                <button class="filter-Btn" data-filter="completed">completed</button>
+            </div>
+            <ul id="todoList" class="todo-list">
+              
+            </ul>
+            <div class="todo-footer">
+                <span class="item-lefts" id="itemLeft"><span id="remaining-count">0</span>items left</span>
+                <button class="clear-completed" id="clearCompletedBtn">Clear Completed</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
